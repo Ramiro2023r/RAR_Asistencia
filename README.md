@@ -6,6 +6,12 @@
 ![WebAuthn](https://img.shields.io/badge/Security-WebAuthn-orange.svg)
 
 **RaR Asistencia** es un sistema profesional de gestión de asistencia de personal diseñado con un enfoque en la seguridad, precisión y cumplimiento legal (Perú). Utiliza tecnologías de vanguardia como biometría WebAuthn y geofencing para garantizar que los registros sean auténticos y ocurran en el lugar de trabajo.
+Prototipo:
+<img width="1910" height="740" alt="image" src="https://github.com/user-attachments/assets/6a9cffe2-088f-4192-a1e8-2b8ef748fd29" />
+<img width="1919" height="844" alt="image" src="https://github.com/user-attachments/assets/600a0117-4627-45e4-a6bd-843cacd7e511" />
+<img width="1905" height="853" alt="image" src="https://github.com/user-attachments/assets/df72bb21-2b67-4120-85b4-b294260d6b5a" />
+<img width="1912" height="857" alt="image" src="https://github.com/user-attachments/assets/03363660-5569-4672-9f11-9f6bfb9004c9" />
+
 
 ## 🚀 Funcionalidades Principales
 
